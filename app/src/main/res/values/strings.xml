@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghi Âm Cuộc Gọi</string>
+    <string name="service_label">Ghi Âm Cuộc Gọi</string>
+    <string name="service_description">Cho phép ứng dụng phát hiện cuộc gọi, hiện nút ghi âm nổi và ghi âm trong lúc gọi. Ứng dụng không đọc nội dung màn hình và không gửi dữ liệu đi đâu; bản ghi chỉ lưu trên máy bạn.</string>
+</resources>
